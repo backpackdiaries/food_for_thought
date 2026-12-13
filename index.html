@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -69,26 +70,25 @@ img {
 ================================= */
 
 .instagram-button {
+    position: fixed;
 
     /* POSITION CONTROLS */
-    position: fixed;
     left: 50%;
     top: 10%;
 
     /* SIZE CONTROL */
     width: 320px;
 
-    /* OTHER SETTINGS */
     z-index: 10;
     display: block;
     line-height: 0;
 }
 
 .instagram-eyes {
-    width: 100%;
-    max-width: none;
-    height: auto;
     display: block;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
 }
 
 
@@ -96,7 +96,7 @@ img {
    MOBILE SETTINGS
 ================================= */
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
 
     body {
         width: 100%;
@@ -128,14 +128,15 @@ img {
     /* INSTAGRAM BUTTON - MOBILE */
 
     .instagram-button {
-
-        /* POSITION CONTROLS */
         left: 50%;
         top: 20%;
+        width: 640px !important;
+    }
 
-        /* SIZE CONTROL */
-        width: 800px;
-
+    .instagram-eyes {
+        width: 100% !important;
+        max-width: none !important;
+        height: auto !important;
     }
 
 }
@@ -146,6 +147,7 @@ img {
 
 <body>
 
+    <!-- INSTAGRAM BUTTON -->
 
     <a class="instagram-button"
        href="https://www.instagram.com/analisamcfarlane/"
@@ -160,13 +162,12 @@ img {
     </a>
 
 
-
+    <!-- ASCII ART DIRECTORY -->
 
     <div class="ascii-container">
 
 <pre>
                                        
-
                 ¸„.-•~¹°”ˆ˜¨ w̾e̾l̾c̾o̾m̾e̾ ¨˜ˆ”°¹~•-.„¸          
 
                            ººººººººººº                        º     
@@ -190,7 +191,6 @@ img {
                       ºº                      ººº                   
                         ºººº             ºººººº                     
                             ººººººººººººº       
-
 
 </pre>
 
