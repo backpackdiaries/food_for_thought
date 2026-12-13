@@ -1,9 +1,11 @@
-
-
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Food for Thought</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="images/icon.png" type="image/png">
     <link rel="apple-touch-icon" href="images/icon.png">
@@ -74,21 +76,22 @@ img {
 
     /* POSITION CONTROLS */
     left: 50%;
-    top: 10%;
+    top: 50%;
 
     /* SIZE CONTROL */
     width: 320px;
+    height: auto;
 
-    z-index: 10;
+    z-index: 9999;
     display: block;
     line-height: 0;
 }
 
-.instagram-eyes {
+.instagram-button img {
+    width: 100%;
+    height: auto;
+    max-width: none;
     display: block;
-    width: 100% !important;
-    max-width: none !important;
-    height: auto !important;
 }
 
 
@@ -96,7 +99,7 @@ img {
    MOBILE SETTINGS
 ================================= */
 
-@media screen and (max-width: 768px) {
+@media only screen and (max-width: 768px) {
 
     body {
         width: 100%;
@@ -128,15 +131,23 @@ img {
     /* INSTAGRAM BUTTON - MOBILE */
 
     .instagram-button {
-        left: 50%;
-        top: 20%;
+        position: fixed !important;
+
+        /* POSITION CONTROLS */
+        left: 50% !important;
+        top: 50% !important;
+
+        /* SIZE CONTROL */
         width: 640px !important;
+        height: auto !important;
+
+        transform: none !important;
     }
 
-    .instagram-eyes {
-        width: 100% !important;
-        max-width: none !important;
+    .instagram-button img {
+        width: 640px !important;
         height: auto !important;
+        max-width: none !important;
     }
 
 }
@@ -147,7 +158,11 @@ img {
 
 <body>
 
-    <!-- INSTAGRAM BUTTON -->
+
+    <!-- =================================
+         INSTAGRAM BUTTON
+         INDEPENDENT OF ASCII ART
+    ================================= -->
 
     <a class="instagram-button"
        href="https://www.instagram.com/analisamcfarlane/"
@@ -155,14 +170,16 @@ img {
        rel="noopener noreferrer">
 
         <img
-            class="instagram-eyes"
             src="images/Untitled_Artwork.gif"
             alt="Instagram">
 
     </a>
 
 
-    <!-- ASCII ART DIRECTORY -->
+
+    <!-- =================================
+         ASCII ART DIRECTORY
+    ================================= -->
 
     <div class="ascii-container">
 
@@ -195,6 +212,7 @@ img {
 </pre>
 
     </div>
+
 
 </body>
 </html>
